@@ -214,7 +214,16 @@ In der nachfolgenden Tabelle fasst die verschiedenen Blinkcodes zusammen
 [Top of document](#dcc-zdecoder)
 
 ## Firmware
-Hier kann, eine entsprechende Datei vorausgesetzt, die Firmware des decoders aktualisiert werden
+Für jeden Git-Release wird die passende Firmwaredatei (`.bin`) als Release-Asset bereitgestellt. Die veröffentlichten Dateien sind auf der [GitHub-Releases-Seite](https://github.com/minou65/zDecoder/releases) zu finden. Für den zDecoder ist die zum ESP32 Node32s gehörende Binärdatei zu verwenden.
+
+### Firmware aktualisieren
+1. Die gewünschte `.bin`-Datei aus dem betreffenden Git-Release herunterladen.
+2. Den Decoder einschalten und mit demselben WLAN verbinden. Alternativ mit dem WLAN des Decoders verbinden, wenn dieser seinen eigenen Access Point bereitstellt.
+3. Die Weboberfläche des Decoders im Browser öffnen: `http://<IP-Adresse>/update`. Die IP-Adresse ist die Standardadresse `192.168.4.1`, wenn der Decoder als Access Point läuft, oder die vom WLAN-Router zugewiesene Adresse.
+4. Die heruntergeladene `.bin`-Datei auswählen und den Upload starten.
+5. Warten, bis der Upload abgeschlossen ist und der Decoder neu gestartet hat. Währenddessen weder die Stromversorgung noch die WLAN-Verbindung unterbrechen. Anschliessend die Weboberfläche erneut öffnen und die angezeigte Firmwareversion prüfen.
+
+Das Git-Release dient als Download-Ort; die Firmware wird nicht automatisch aus Git heruntergeladen. Die Datei muss manuell über die Update-Seite hochgeladen werden.
 
 ## Reset
 Wurde das Passwort vergessen oder funktioniert der Decoder nicht mehr kann durch schliessen des Jumpers Reset während dem booten, der Decoder auf die Werkseinstellungen zurückgesetzt werden.
