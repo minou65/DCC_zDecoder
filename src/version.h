@@ -1,10 +1,10 @@
 #define VERSION_MAJOR 1
-#define VERSION_MINOR 5
-#define VERSION_PATCH 3
+#define VERSION_MINOR 6
+#define VERSION_PATCH 0
 
 // Automatically generated build version. Do not modify.
-#define VERSION_BUILD 1132
-#define VERSION_DATE "2026-01-24"
-#define VERSION_TIME "07:24:49"
-#define VERSION "1.5.3.1132"
-#define VERSION_STR "1.5.3.1132 (2026-01-24 07:24:49)"
+#define VERSION_BUILD 1133
+#define VERSION_DATE "2026-10-24"
+#define VERSION_TIME "06:25:49"
+#define VERSION "1.6.0.1133"
+#define VERSION_STR "1.6.0.1133 (2026-10-24 06:25:49)"
