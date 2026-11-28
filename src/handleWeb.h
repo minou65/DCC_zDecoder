@@ -1,11 +1,11 @@
-// webhandling.h
+// handleWeb.h
 #define IOTWEBCONF_DEBUG_TO_SERIAL
 #define IOTWEBCONFASYNC_DEBUG_TO_SERIAL 1
 
 #pragma once
 
-#ifndef _WEBHANDLING_h
-#define _WEBHANDLING_h
+#ifndef _HANDLEWEB_h
+#define _HANDLEWEB_h
 
 #if defined(ARDUINO) && ARDUINO >= 100
 	#include "arduino.h"
@@ -27,8 +27,8 @@
 #include <IotWebConfAsyncUpdateServer.h>
 #include <IotWebRoot.h>
 
-void websetup();
-void webloop();
+void setupWeb();
+void loopWeb();
 
 
 class MySelectParameter : public iotwebconf::SelectParameter {

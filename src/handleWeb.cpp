@@ -10,7 +10,7 @@
 #include <IotWebConfAsyncUpdateServer.h>
 #include <IotWebRoot.h>
 
-#include "webhandling.h"
+#include "handleWeb.h"
 #include "common.h"
 #include "html.h"
 #include "favicon.h"
@@ -506,7 +506,7 @@ void handleConfigSavedPage(iotwebconf::WebRequestWrapper* webRequestWrapper){
     webRequestWrapper->send(302, "text/plain", "Config saved");
 }
 
-void websetup(){
+void setupWeb(){
 
     OutputGroup1.setNext(&OutputGroup2);
     OutputGroup2.setNext(&OutputGroup3);
@@ -589,7 +589,7 @@ void websetup(){
 	convertSettings();
 }
 
-void webloop(){
+void loopWeb(){
     iotWebConf.doLoop();
     ArduinoOTA.handle();
 

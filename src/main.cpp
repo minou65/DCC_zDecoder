@@ -7,11 +7,11 @@
 #define IOTWEBCONFASYNC_DEBUG_TO_SERIAL 1
 
 #include <Arduino.h>
+#include <build_version.h>
 
-#include "version.h"
 #include "pinmapping.h"
 
-#include "webhandling.h"
+#include "handleWeb.h"
 
 #include "ESP32_DecoderCore.h"
 
@@ -22,6 +22,7 @@ TaskHandle_t TaskHandle;
 
 bool ResetDCCDecoder = false;
 
+void loop2(void* parameter);
 
 void zDecoderReset() {
 	OutputGroup* outputgroup_ = &OutputGroup1;
@@ -70,9 +71,9 @@ void zDecoderInit(void) {
 
 			Accessory* newAccessory_ = nullptr;
 
-			// Prüfen auf Servomode
+			// Prï¿½fen auf Servomode
 			if (Mode_ == 190 || Mode_ == 191 || Mode_ == 192 || Mode_ == 193) {
-				// Beispiel: ServoAccessory-Konstruktor anpassen, falls andere Parameter benötigt werden
+				// Beispiel: ServoAccessory-Konstruktor anpassen, falls andere Parameter benï¿½tigt werden
 				// Accessory* createServoAccessory(uint16_t Mode, uint16_t Address, uint8_t ServoPort, uint16_t limit1, uint16_t limit2, uint16_t travelTime, uint16_t timeOn, uint16_t timeOff)
 				newAccessory_ = createServoAccessory(Mode_, Address_, OutputIndex_, TimeOnFade_, TimeOffFade_, Multiplier_, TimeOn_, TimeOff_);
 			}
@@ -138,7 +139,7 @@ void setup() {
 	ESP32PWM::allocateTimer(3);
 
 	NMRAsetup();
-	websetup();
+	setupWeb();
 
 	if (CONFIG_PIN >= 0) {
 		pinMode(CONFIG_PIN, INPUT_PULLUP);
@@ -164,7 +165,7 @@ void setup() {
 
 void loop() {
 	NMRAloop();
-	webloop();
+	loopWeb();
 }
 
 void loop2(void* parameter) {
