@@ -1,0 +1,208 @@
+Netlist
+
+Exported from DCC zDecoder.sch at 24.12.2026 09:34
+
+EAGLE Version 9.6.2 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Net      Part     Pad      Pin        Sheet
+
++3V3     ESP1     3V3      3V3        1
+         R3       2        2          1
+         R4       2        2          1
+
++5V      C2       1        1          1
+         C3       1        1          1
+         C4       1        1          1
+         C5       1        1          1
+         ESP1     VIN      VIN        1
+         IC1      OUT      OUT        1
+         J1       3        3          1
+         OK1      7        VE         1
+         OK1      8        VCC        1
+         X10      2        S          1
+         X11      2        S          1
+         X12      2        S          1
+         X7       2        S          1
+         X8       2        S          1
+         X9       2        S          1
+
+GND      B1       -        -          1
+         C1       -        -          1
+         C2       2        2          1
+         C3       2        2          1
+         C4       2        2          1
+         C5       2        2          1
+         ESP1     GND@1    GND        1
+         ESP1     GND@2    GND        1
+         IC1      GND      GND        1
+         IC2      9        GND        1
+         IC3      9        GND        1
+         OK1      5        GND        1
+         R1       1        1          1
+         RESET    2        2          1
+         X10      3        S          1
+         X11      3        S          1
+         X12      3        S          1
+         X7       3        S          1
+         X8       3        S          1
+         X9       3        S          1
+
+GPIO2    ESP1     D2       IO2        1
+         OK1      6        VO         1
+         R4       1        1          1
+
+GPIO39   ESP1     D39      VN-IO39    1
+         R3       1        1          1
+         RESET    1        1          1
+
+N$1      IC2      11       OUT8       1
+         X1       A1       -1         1
+
+N$2      IC2      12       OUT7       1
+         X1       A2       -2         1
+
+N$3      LED1     K        C          1
+         R1       2        2          1
+
+N$4      IC2      13       OUT6       1
+         X1       A3       -3         1
+
+N$5      B1       AC1      AC1        1
+         F1       2        2          1
+
+N$6      B1       AC2      AC2        1
+         X6       A2       -2         1
+
+N$7      IC2      14       OUT5       1
+         X1       A4       -4         1
+
+N$8      IC2      15       OUT4       1
+         X1       A5       -5         1
+
+N$9      R2       1        1          1
+         X5       A1       -1         1
+
+N$10     D1       C        C          1
+         OK1      2        A          1
+         R2       2        2          1
+
+N$11     D1       A        A          1
+         OK1      3        C          1
+         X5       A2       -2         1
+
+N$12     IC2      16       OUT3       1
+         X1       A6       -6         1
+
+N$13     IC2      17       OUT2       1
+         X1       A7       -7         1
+
+N$14     IC2      18       OUT1       1
+         X1       A8       -8         1
+
+N$15     F1       1        1          1
+         X6       A1       -1         1
+
+N$16     IC3      18       OUT1       1
+         X2       A8       -8         1
+
+N$17     IC3      17       OUT2       1
+         X2       A7       -7         1
+
+N$18     IC3      16       OUT3       1
+         X2       A6       -6         1
+
+N$19     IC3      15       OUT4       1
+         X2       A5       -5         1
+
+N$20     IC3      14       OUT5       1
+         X2       A4       -4         1
+
+N$21     IC3      13       OUT6       1
+         X2       A3       -3         1
+
+N$22     IC3      12       OUT7       1
+         X2       A2       -2         1
+
+N$23     IC3      11       OUT8       1
+         X2       A1       -1         1
+
+O11      ESP1     D23      IO23       1
+         IC2      8        IN8        1
+         X7       1        S          1
+
+O12      ESP1     D22      IO22       1
+         IC2      7        IN7        1
+         X8       1        S          1
+
+O13      ESP1     D21      IO21       1
+         IC2      6        IN6        1
+         X9       1        S          1
+
+O14      ESP1     D19      IO19       1
+         IC2      5        IN5        1
+         X10      1        S          1
+
+O15      ESP1     D18      IO18       1
+         IC2      4        IN4        1
+         X11      1        S          1
+
+O16      ESP1     D17      IO17       1
+         IC2      3        IN3        1
+         X12      1        S          1
+
+O17      ESP1     D16      IO16       1
+         IC2      2        IN2        1
+
+O18      ESP1     D4       IO4        1
+         IC2      1        IN1        1
+
+O21      ESP1     D33      IO33       1
+         IC3      8        IN8        1
+
+O22      ESP1     D32      IO32       1
+         IC3      7        IN7        1
+
+O23      ESP1     D25      IO25       1
+         IC3      6        IN6        1
+
+O24      ESP1     D26      IO26       1
+         IC3      5        IN5        1
+
+O25      ESP1     D27      IO27       1
+         IC3      4        IN4        1
+
+O26      ESP1     D14      IO14       1
+         IC3      3        IN3        1
+
+O27      ESP1     D12      IO12       1
+         IC3      2        IN2        1
+
+O28      ESP1     D13      IO13       1
+         IC3      1        IN1        1
+
+V+       IC2      10       DIODE      1
+         IC3      10       DIODE      1
+         J1       2        2          1
+         X3       A1       -1         1
+         X3       A2       -2         1
+         X3       A3       -3         1
+         X3       A4       -4         1
+         X3       A5       -5         1
+         X3       A6       -6         1
+         X3       A7       -7         1
+         X3       A8       -8         1
+         X4       A1       -1         1
+         X4       A2       -2         1
+         X4       A3       -3         1
+         X4       A4       -4         1
+         X4       A5       -5         1
+         X4       A6       -6         1
+         X4       A7       -7         1
+         X4       A8       -8         1
+
+VCC      B1       +        +          1
+         C1       +        +          1
+         IC1      IN       IN         1
+         J1       1        1          1
+         LED1     A        A          1
+

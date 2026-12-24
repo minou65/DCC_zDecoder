@@ -38,6 +38,8 @@ Das ist ein NRMA DCC dekoder basirend auf einem ESP32 NodeMCU.
 - Wird via Web UI konfiguriert
 - Kann via DCC oder Web UI gesteuert werden
 
+Die DCC-Adressen und Ausgangsgruppen werden über die Weboberfläche eingestellt. Die CV-Programmierung über DCC ist für dieses Projekt deaktiviert; ein ACK-Ausgang ist nicht erforderlich.
+
 Der Decoder kann an einer Spannung von 8 - 28V DC oder 18 - 36V AC betrieben werden. Pro Ausgang
 kann eine Last von 500mA geschaltet werden. Ist J1 auf der Stellung 5V, darf der gesamt Strom 1A
 nicht übersteigen.
