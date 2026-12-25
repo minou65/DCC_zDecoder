@@ -1,42 +1,42 @@
 Partlist
 
-Exported from DCC zDecoder.sch at 24.12.2026 09:34
+Exported from DCC zDecoder.brd at 25.12.2026 07:41
 
 EAGLE Version 9.6.2 Copyright (c) 1988-2020 Autodesk, Inc.
 
 Assembly variant: 
 
-Part     Value          Device          Package          Library     Sheet
+Part     Value          Package          Library     Position (mm)         Orientation
 
-B1       B80R DIO       RB1A            RB1A             rectifier   1
-C1       2200u 35V      CPOL-EUE5-8.5   E5-8,5           rcl         1
-C2       10u            C-EU050-024X044 C050-024X044     rcl         1
-C3       100n           C-EU050-024X044 C050-024X044     rcl         1
-C4       100n           C-EU050-024X044 C050-024X044     rcl         1
-C5       100n           C-EU050-024X044 C050-024X044     rcl         1
-D1       B5819W         B5819W          SOD-123_MINI-SMA _smd        1
-ESP1     ESP32DEVKITV1  ESP32DEVKITV1   ESP32-DEVKITV1   _esp32      1
-F1       900mA          TE5             TE5              fuse        1
-IC1      R-78E05-1.0    R-78E-XX1.0     R-78E-XX1.0      _eigene     1
-IC2      ULN2803        ULN2803DIL18    DIL18            _eigene     1
-IC3      ULN2803        ULN2803DIL18    DIL18            _eigene     1
-J1       MPE 087-1-003  JP2E            JP2              jumper      1
-LED1     green 3mm      TLLG4400        LED3MM           led         1
-OK1      6N137          6N137           DIL08            optocoupler 1
-R1       4.7k           R-EU_0207/10    0207/10          rcl         1
-R2       1k5            R-EU_0207/10    0207/10          rcl         1
-R3       10k            R-EU_0207/10    0207/10          rcl         1
-R4       10k            R-EU_0207/10    0207/10          rcl         1
-RESET    MPE 087-1-002  JP1E            JP1              jumper      1
-X1       DG240 2,54-8   233-508         233-508          con-wago255 1
-X2       DG240 2,54-8   233-508         233-508          con-wago255 1
-X3       DG240 2,54-8   233-508         233-508          con-wago255 1
-X4       DG240 2,54-8   233-508         233-508          con-wago255 1
-X5       DG240 2,54-2   233-202         233-202          con-wago255 1
-X6       DG240 2,54-2   233-202         233-202          con-wago255 1
-X7       PSS 254/3G     22-23-2031      22-23-2031       con-molex   1
-X8       PSS 254/3G     22-23-2031      22-23-2031       con-molex   1
-X9       PSS 254/3G     22-23-2031      22-23-2031       con-molex   1
-X10      PSS 254/3G     22-23-2031      22-23-2031       con-molex   1
-X11      PSS 254/3G     22-23-2031      22-23-2031       con-molex   1
-X12      PSS 254/3G     22-23-2031      22-23-2031       con-molex   1
+B1       B80R DIO       RB1A             rectifier   (86.36 64.77)         R0
+C1       2200u 35V      E5-8,5           rcl         (73.66 64.77)         R270
+C2       10u            C050-024X044     rcl         (53.848 62.865)       R90
+C3       100n           C050-024X044     rcl         (37.592 66.04)        R270
+C4       100n           C050-024X044     rcl         (4.699 13.716)        R270
+C5       100n           C050-024X044     rcl         (35.179 13.716)       R270
+D1       B5819W         SOD-123_MINI-SMA _smd        (38.862 78.74)        R270
+ESP1     ESP32DEVKITV1  ESP32-DEVKITV1   _esp32      (20.32 50.8)          R270
+F1       900mA          TE5              fuse        (95.25 69.85)         R270
+IC1      R-78E05-1.0    R-78E-XX1.0      _eigene     (62.23 64.77)         R270
+IC2      ULN2803        DIL18            _eigene     (45.72 20.32)         R270
+IC3      ULN2803        DIL18            _eigene     (45.72 45.72)         R270
+JP1                     JP1              jumper      (3.81 35.56)          R180
+JP2                     JP2              jumper      (49.403 64.262)       R90
+JP3                     JP2              jumper      (11.43 12.7)          R90
+JP4                     JP2              jumper      (15.24 12.7)          R90
+JP5                     JP2              jumper      (19.05 12.7)          R90
+JP6                     JP2              jumper      (22.86 12.7)          R90
+JP7                     JP2              jumper      (26.67 12.7)          R90
+JP8                     JP2              jumper      (30.48 12.7)          R90
+LED1     green 3mm      LED3MM           led         (76.2 82.55)          R0
+OK1      6N137          DIL08            optocoupler (48.26 78.74)         R270
+R1       4.7k           0207/10          rcl         (74.93 73.66)         R0
+R2       1k5            0207/10          rcl         (74.93 77.47)         R0
+R3       10k            0207/10          rcl         (21.336 58.42)        R270
+R4       10k            0207/10          rcl         (16.51 58.42)         R270
+X1       DG240 2,54-8   233-508          con-wago255 (59.69 17.78)         R90
+X2       DG240 2,54-8   233-508          con-wago255 (59.69 43.18)         R90
+X3       DG240 2,54-8   233-508          con-wago255 (88.9 22.86)          R90
+X4       DG240 2,54-8   233-508          con-wago255 (88.9 46.99)          R90
+X5       DG240 2,54-2   233-202          con-wago255 (62.23 77.47)         R180
+X6       DG240 2,54-2   233-202          con-wago255 (86.36 77.47)         R180

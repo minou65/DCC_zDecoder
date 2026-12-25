@@ -17799,236 +17799,6 @@ Types 233 and 234&lt;p&gt;
 </deviceset>
 </devicesets>
 </library>
-<library name="jumper" urn="urn:adsk.eagle:library:252">
-<description>&lt;b&gt;Jumpers&lt;/b&gt;&lt;p&gt;
-&lt;author&gt;Created by librarian@cadsoft.de&lt;/author&gt;</description>
-<packages>
-<package name="JP2" urn="urn:adsk.eagle:footprint:15390/1" library_version="2">
-<description>&lt;b&gt;JUMPER&lt;/b&gt;</description>
-<wire x1="-3.81" y1="-1.016" x2="-3.81" y2="1.016" width="0.1524" layer="21"/>
-<wire x1="3.556" y1="1.27" x2="1.524" y2="1.27" width="0.1524" layer="21"/>
-<wire x1="1.27" y1="1.016" x2="1.524" y2="1.27" width="0.1524" layer="21"/>
-<wire x1="3.556" y1="-1.27" x2="1.524" y2="-1.27" width="0.1524" layer="21"/>
-<wire x1="1.27" y1="-1.016" x2="1.524" y2="-1.27" width="0.1524" layer="21"/>
-<wire x1="3.556" y1="-1.27" x2="3.81" y2="-1.016" width="0.1524" layer="21"/>
-<wire x1="3.556" y1="1.27" x2="3.81" y2="1.016" width="0.1524" layer="21"/>
-<wire x1="3.81" y1="1.016" x2="3.81" y2="-1.016" width="0.1524" layer="21"/>
-<wire x1="1.016" y1="1.27" x2="1.27" y2="1.016" width="0.1524" layer="21"/>
-<wire x1="1.016" y1="1.27" x2="-1.016" y2="1.27" width="0.1524" layer="21"/>
-<wire x1="-1.27" y1="1.016" x2="-1.016" y2="1.27" width="0.1524" layer="21"/>
-<wire x1="-1.524" y1="1.27" x2="-1.27" y2="1.016" width="0.1524" layer="21"/>
-<wire x1="-3.81" y1="1.016" x2="-3.556" y2="1.27" width="0.1524" layer="21"/>
-<wire x1="-1.524" y1="1.27" x2="-3.556" y2="1.27" width="0.1524" layer="21"/>
-<wire x1="1.016" y1="-1.27" x2="1.27" y2="-1.016" width="0.1524" layer="21"/>
-<wire x1="-1.27" y1="-1.016" x2="-1.016" y2="-1.27" width="0.1524" layer="21"/>
-<wire x1="-1.524" y1="-1.27" x2="-1.27" y2="-1.016" width="0.1524" layer="21"/>
-<wire x1="-3.81" y1="-1.016" x2="-3.556" y2="-1.27" width="0.1524" layer="21"/>
-<wire x1="1.016" y1="-1.27" x2="-1.016" y2="-1.27" width="0.1524" layer="21"/>
-<wire x1="-1.524" y1="-1.27" x2="-3.556" y2="-1.27" width="0.1524" layer="21"/>
-<pad name="1" x="-2.54" y="0" drill="0.9144" shape="long" rot="R90"/>
-<pad name="2" x="0" y="0" drill="0.9144" shape="long" rot="R90"/>
-<pad name="3" x="2.54" y="0" drill="0.9144" shape="long" rot="R90"/>
-<text x="-3.556" y="1.651" size="1.27" layer="25" ratio="10">&gt;NAME</text>
-<text x="-2.54" y="-2.667" size="0.9906" layer="21" ratio="12">1</text>
-<text x="0" y="-2.667" size="0.9906" layer="21" ratio="12">2</text>
-<text x="2.54" y="-2.667" size="0.9906" layer="21" ratio="12">3</text>
-<text x="-3.556" y="-4.318" size="1.27" layer="27" ratio="10">&gt;VALUE</text>
-<rectangle x1="-2.8448" y1="-0.3048" x2="-2.2352" y2="0.3048" layer="51"/>
-<rectangle x1="-0.3048" y1="-0.3048" x2="0.3048" y2="0.3048" layer="51"/>
-<rectangle x1="2.2352" y1="-0.3048" x2="2.8448" y2="0.3048" layer="51"/>
-</package>
-<package name="JP1" urn="urn:adsk.eagle:footprint:15398/1" library_version="2">
-<description>&lt;b&gt;JUMPER&lt;/b&gt;</description>
-<wire x1="-1.016" y1="0" x2="-1.27" y2="0.254" width="0.1524" layer="21"/>
-<wire x1="-1.016" y1="0" x2="-1.27" y2="-0.254" width="0.1524" layer="21"/>
-<wire x1="1.016" y1="0" x2="1.27" y2="0.254" width="0.1524" layer="21"/>
-<wire x1="1.016" y1="0" x2="1.27" y2="-0.254" width="0.1524" layer="21"/>
-<wire x1="1.27" y1="-0.254" x2="1.27" y2="-2.286" width="0.1524" layer="21"/>
-<wire x1="1.016" y1="-2.54" x2="1.27" y2="-2.286" width="0.1524" layer="21"/>
-<wire x1="1.27" y1="2.286" x2="1.016" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="1.27" y1="2.286" x2="1.27" y2="0.254" width="0.1524" layer="21"/>
-<wire x1="1.016" y1="2.54" x2="-1.016" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="-1.27" y1="2.286" x2="-1.016" y2="2.54" width="0.1524" layer="21"/>
-<wire x1="-1.27" y1="2.286" x2="-1.27" y2="0.254" width="0.1524" layer="21"/>
-<wire x1="-1.27" y1="-0.254" x2="-1.27" y2="-2.286" width="0.1524" layer="21"/>
-<wire x1="-1.016" y1="-2.54" x2="-1.27" y2="-2.286" width="0.1524" layer="21"/>
-<wire x1="-1.016" y1="-2.54" x2="1.016" y2="-2.54" width="0.1524" layer="21"/>
-<pad name="1" x="0" y="-1.27" drill="0.9144" shape="long"/>
-<pad name="2" x="0" y="1.27" drill="0.9144" shape="long"/>
-<text x="-1.651" y="-2.54" size="1.27" layer="25" ratio="10" rot="R90">&gt;NAME</text>
-<text x="2.921" y="-2.54" size="1.27" layer="27" ratio="10" rot="R90">&gt;VALUE</text>
-<rectangle x1="-0.3048" y1="0.9652" x2="0.3048" y2="1.5748" layer="51"/>
-<rectangle x1="-0.3048" y1="-1.5748" x2="0.3048" y2="-0.9652" layer="51"/>
-</package>
-</packages>
-<packages3d>
-<package3d name="JP2" urn="urn:adsk.eagle:package:15452/1" type="box" library_version="2">
-<description>JUMPER</description>
-<packageinstances>
-<packageinstance name="JP2"/>
-</packageinstances>
-</package3d>
-<package3d name="JP1" urn="urn:adsk.eagle:package:15455/1" type="box" library_version="2">
-<description>JUMPER</description>
-<packageinstances>
-<packageinstance name="JP1"/>
-</packageinstances>
-</package3d>
-</packages3d>
-<symbols>
-<symbol name="JP3E" urn="urn:adsk.eagle:symbol:15389/1" library_version="2">
-<wire x1="2.54" y1="0" x2="2.54" y2="1.27" width="0.1524" layer="94"/>
-<wire x1="0" y1="0" x2="0" y2="1.27" width="0.1524" layer="94"/>
-<wire x1="-2.54" y1="0" x2="-2.54" y2="1.27" width="0.1524" layer="94"/>
-<wire x1="2.54" y1="2.54" x2="2.54" y2="1.27" width="0.4064" layer="94"/>
-<wire x1="0" y1="2.54" x2="0" y2="1.27" width="0.4064" layer="94"/>
-<wire x1="-2.54" y1="2.54" x2="-2.54" y2="1.27" width="0.4064" layer="94"/>
-<wire x1="-3.175" y1="0" x2="3.175" y2="0" width="0.4064" layer="94"/>
-<wire x1="3.175" y1="0" x2="3.175" y2="0.635" width="0.4064" layer="94"/>
-<wire x1="3.175" y1="0.635" x2="-3.175" y2="0.635" width="0.4064" layer="94"/>
-<wire x1="-3.175" y1="0.635" x2="-3.175" y2="0" width="0.4064" layer="94"/>
-<text x="-3.81" y="0" size="1.778" layer="95" rot="R90">&gt;NAME</text>
-<text x="5.715" y="0" size="1.778" layer="96" rot="R90">&gt;VALUE</text>
-<pin name="1" x="-2.54" y="-2.54" visible="pad" length="short" direction="pas" rot="R90"/>
-<pin name="2" x="0" y="-2.54" visible="pad" length="short" direction="pas" rot="R90"/>
-<pin name="3" x="2.54" y="-2.54" visible="pad" length="short" direction="pas" rot="R90"/>
-</symbol>
-<symbol name="JP2E" urn="urn:adsk.eagle:symbol:15391/1" library_version="2">
-<wire x1="0" y1="0" x2="0" y2="1.27" width="0.1524" layer="94"/>
-<wire x1="0" y1="2.54" x2="0" y2="1.27" width="0.4064" layer="94"/>
-<wire x1="2.54" y1="0" x2="2.54" y2="1.27" width="0.1524" layer="94"/>
-<wire x1="2.54" y1="2.54" x2="2.54" y2="1.27" width="0.4064" layer="94"/>
-<wire x1="-0.635" y1="0" x2="3.175" y2="0" width="0.4064" layer="94"/>
-<wire x1="3.175" y1="0" x2="3.175" y2="0.635" width="0.4064" layer="94"/>
-<wire x1="3.175" y1="0.635" x2="-0.635" y2="0.635" width="0.4064" layer="94"/>
-<wire x1="-0.635" y1="0.635" x2="-0.635" y2="0" width="0.4064" layer="94"/>
-<text x="-1.27" y="0" size="1.778" layer="95" rot="R90">&gt;NAME</text>
-<text x="5.715" y="0" size="1.778" layer="96" rot="R90">&gt;VALUE</text>
-<pin name="1" x="0" y="-2.54" visible="pad" length="short" direction="pas" rot="R90"/>
-<pin name="2" x="2.54" y="-2.54" visible="pad" length="short" direction="pas" rot="R90"/>
-</symbol>
-</symbols>
-<devicesets>
-<deviceset name="JP2E" urn="urn:adsk.eagle:component:15482/2" prefix="JP" uservalue="yes" library_version="2">
-<description>&lt;b&gt;JUMPER&lt;/b&gt;</description>
-<gates>
-<gate name="1" symbol="JP3E" x="0" y="0"/>
-</gates>
-<devices>
-<device name="" package="JP2">
-<connects>
-<connect gate="1" pin="1" pad="1"/>
-<connect gate="1" pin="2" pad="2"/>
-<connect gate="1" pin="3" pad="3"/>
-</connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:15452/1"/>
-</package3dinstances>
-<technologies>
-<technology name="">
-<attribute name="POPULARITY" value="34" constant="no"/>
-</technology>
-</technologies>
-</device>
-</devices>
-</deviceset>
-<deviceset name="JP1E" urn="urn:adsk.eagle:component:15487/2" prefix="JP" uservalue="yes" library_version="2">
-<description>&lt;b&gt;JUMPER&lt;/b&gt;</description>
-<gates>
-<gate name="A" symbol="JP2E" x="2.54" y="0"/>
-</gates>
-<devices>
-<device name="" package="JP1">
-<connects>
-<connect gate="A" pin="1" pad="1"/>
-<connect gate="A" pin="2" pad="2"/>
-</connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:15455/1"/>
-</package3dinstances>
-<technologies>
-<technology name="">
-<attribute name="POPULARITY" value="61" constant="no"/>
-</technology>
-</technologies>
-</device>
-</devices>
-</deviceset>
-</devicesets>
-</library>
-<library name="con-molex" urn="urn:adsk.eagle:library:165">
-<description>&lt;b&gt;Molex Connectors&lt;/b&gt;&lt;p&gt;
-&lt;author&gt;Created by librarian@cadsoft.de&lt;/author&gt;</description>
-<packages>
-<package name="22-23-2031" urn="urn:adsk.eagle:footprint:8078260/1" library_version="5">
-<description>&lt;b&gt;KK® 254 Solid Header, Vertical, with Friction Lock, 3 Circuits, Tin (Sn) Plating&lt;/b&gt;&lt;p&gt;&lt;a href =http://www.molex.com/pdm_docs/sd/022232031_sd.pdf&gt;Datasheet &lt;/a&gt;</description>
-<wire x1="-3.81" y1="3.175" x2="3.81" y2="3.175" width="0.254" layer="21"/>
-<wire x1="3.81" y1="3.175" x2="3.81" y2="1.27" width="0.254" layer="21"/>
-<wire x1="3.81" y1="1.27" x2="3.81" y2="-3.175" width="0.254" layer="21"/>
-<wire x1="3.81" y1="-3.175" x2="-3.81" y2="-3.175" width="0.254" layer="21"/>
-<wire x1="-3.81" y1="-3.175" x2="-3.81" y2="1.27" width="0.254" layer="21"/>
-<wire x1="-3.81" y1="1.27" x2="-3.81" y2="3.175" width="0.254" layer="21"/>
-<wire x1="-3.81" y1="1.27" x2="3.81" y2="1.27" width="0.254" layer="21"/>
-<pad name="1" x="-2.54" y="0" drill="1" shape="long" rot="R90"/>
-<pad name="2" x="0" y="0" drill="1" shape="long" rot="R90"/>
-<pad name="3" x="2.54" y="0" drill="1" shape="long" rot="R90"/>
-<text x="-3.81" y="3.81" size="1.016" layer="25" ratio="10">&gt;NAME</text>
-<text x="-3.81" y="-5.08" size="1.016" layer="27" ratio="10">&gt;VALUE</text>
-</package>
-</packages>
-<packages3d>
-<package3d name="22-23-2031" urn="urn:adsk.eagle:package:8078634/1" type="box" library_version="5">
-<description>&lt;b&gt;KK® 254 Solid Header, Vertical, with Friction Lock, 3 Circuits, Tin (Sn) Plating&lt;/b&gt;&lt;p&gt;&lt;a href =http://www.molex.com/pdm_docs/sd/022232031_sd.pdf&gt;Datasheet &lt;/a&gt;</description>
-<packageinstances>
-<packageinstance name="22-23-2031"/>
-</packageinstances>
-</package3d>
-</packages3d>
-<symbols>
-<symbol name="MV" urn="urn:adsk.eagle:symbol:6783/2" library_version="5">
-<wire x1="1.27" y1="0" x2="0" y2="0" width="0.6096" layer="94"/>
-<text x="2.54" y="-0.762" size="1.524" layer="95">&gt;NAME</text>
-<text x="-0.762" y="1.397" size="1.778" layer="96">&gt;VALUE</text>
-<pin name="S" x="-2.54" y="0" visible="off" length="short" direction="pas"/>
-</symbol>
-<symbol name="M" urn="urn:adsk.eagle:symbol:6785/2" library_version="5">
-<wire x1="1.27" y1="0" x2="0" y2="0" width="0.6096" layer="94"/>
-<text x="2.54" y="-0.762" size="1.524" layer="95">&gt;NAME</text>
-<pin name="S" x="-2.54" y="0" visible="off" length="short" direction="pas"/>
-</symbol>
-</symbols>
-<devicesets>
-<deviceset name="22-23-2031" urn="urn:adsk.eagle:component:8078937/3" prefix="X" library_version="5">
-<description>.100" (2.54mm) Center Header - 3 Pin</description>
-<gates>
-<gate name="-1" symbol="MV" x="0" y="2.54" addlevel="always" swaplevel="1"/>
-<gate name="-2" symbol="M" x="0" y="0" addlevel="always" swaplevel="1"/>
-<gate name="-3" symbol="M" x="0" y="-2.54" addlevel="always" swaplevel="1"/>
-</gates>
-<devices>
-<device name="" package="22-23-2031">
-<connects>
-<connect gate="-1" pin="S" pad="1"/>
-<connect gate="-2" pin="S" pad="2"/>
-<connect gate="-3" pin="S" pad="3"/>
-</connects>
-<package3dinstances>
-<package3dinstance package3d_urn="urn:adsk.eagle:package:8078634/1"/>
-</package3dinstances>
-<technologies>
-<technology name="">
-<attribute name="MF" value="MOLEX" constant="no"/>
-<attribute name="MPN" value="22-23-2031" constant="no"/>
-<attribute name="OC_FARNELL" value="1462950" constant="no"/>
-<attribute name="OC_NEWARK" value="30C0862" constant="no"/>
-<attribute name="POPULARITY" value="35" constant="no"/>
-</technology>
-</technologies>
-</device>
-</devices>
-</deviceset>
-</devicesets>
-</library>
 <library name="fuse" urn="urn:adsk.eagle:library:233">
 <description>&lt;b&gt;Fuses and Fuse Holders&lt;/b&gt;&lt;p&gt;
 &lt;author&gt;Created by librarian@cadsoft.de&lt;/author&gt;</description>
@@ -18334,13 +18104,517 @@ Cathode = K, Anode = A</description>
 </deviceset>
 </devicesets>
 </library>
+<library name="holes" urn="urn:adsk.eagle:library:237">
+<description>&lt;b&gt;Mounting Holes and Pads&lt;/b&gt;&lt;p&gt;
+&lt;author&gt;Created by librarian@cadsoft.de&lt;/author&gt;</description>
+<packages>
+<package name="2,8" urn="urn:adsk.eagle:footprint:14239/1" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 2.8 mm with drill center</description>
+<wire x1="-1.778" y1="0" x2="0" y2="-1.778" width="2.286" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="1.778" x2="1.778" y2="0" width="2.286" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="0.635" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="2.921" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="2.54" width="2.032" layer="40"/>
+<circle x="0" y="0" radius="2.54" width="2.032" layer="39"/>
+<circle x="0" y="0" radius="2.54" width="2.032" layer="41"/>
+<circle x="0" y="0" radius="2.54" width="2.032" layer="42"/>
+<circle x="0" y="0" radius="2.54" width="2.032" layer="43"/>
+<circle x="0" y="0" radius="1.5" width="0.2032" layer="21"/>
+<hole x="0" y="0" drill="2.8"/>
+</package>
+<package name="3,0" urn="urn:adsk.eagle:footprint:14240/1" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 3.0 mm with drill center</description>
+<wire x1="-2.159" y1="0" x2="0" y2="-2.159" width="2.4892" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.159" x2="2.159" y2="0" width="2.4892" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="3.429" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="39"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="43"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="40"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="41"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="42"/>
+<circle x="0" y="0" radius="1.6" width="0.2032" layer="21"/>
+<text x="-1.27" y="-3.81" size="1.27" layer="48">3,0</text>
+<hole x="0" y="0" drill="3"/>
+</package>
+<package name="3,3" urn="urn:adsk.eagle:footprint:14241/1" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 3.3 mm with drill center</description>
+<wire x1="-2.159" y1="0" x2="0" y2="-2.159" width="2.4892" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.159" x2="2.159" y2="0" width="2.4892" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="3.429" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.048" width="2.54" layer="39"/>
+<circle x="0" y="0" radius="3.048" width="2.54" layer="40"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="43"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="41"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="42"/>
+<circle x="0" y="0" radius="1.75" width="0.2032" layer="21"/>
+<hole x="0" y="0" drill="3.3"/>
+</package>
+<package name="3,6" urn="urn:adsk.eagle:footprint:14242/1" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 3.6 mm with drill center</description>
+<wire x1="-2.159" y1="0" x2="0" y2="-2.159" width="2.4892" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.159" x2="2.159" y2="0" width="2.4892" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="3.429" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.048" width="2.7686" layer="39"/>
+<circle x="0" y="0" radius="3.048" width="2.7686" layer="40"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="43"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="41"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="42"/>
+<circle x="0" y="0" radius="1.9" width="0.2032" layer="21"/>
+<hole x="0" y="0" drill="3.6"/>
+</package>
+<package name="4,1" urn="urn:adsk.eagle:footprint:14243/1" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 4.1 mm with drill center</description>
+<wire x1="-2.54" y1="0" x2="0" y2="-2.54" width="3.9116" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="0" width="3.9116" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="4.4958" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="39"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="40"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="41"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="42"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="43"/>
+<circle x="0" y="0" radius="2.15" width="0.1524" layer="21"/>
+<hole x="0" y="0" drill="4.1"/>
+</package>
+<package name="4,5" urn="urn:adsk.eagle:footprint:14244/1" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 4.5 mm with drill center</description>
+<wire x1="4.445" y1="0" x2="2.159" y2="0" width="0.0508" layer="21"/>
+<wire x1="0" y1="4.445" x2="0" y2="2.159" width="0.0508" layer="21"/>
+<wire x1="-2.159" y1="0" x2="-4.445" y2="0" width="0.0508" layer="21"/>
+<wire x1="0" y1="-2.159" x2="0" y2="-4.445" width="0.0508" layer="21"/>
+<wire x1="-2.54" y1="0" x2="0" y2="-2.54" width="3.9116" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="0" width="3.9116" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="4.4958" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="4.699" width="4.5466" layer="39"/>
+<circle x="0" y="0" radius="4.699" width="4.5466" layer="40"/>
+<circle x="0" y="0" radius="3.8184" width="2.54" layer="41"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="42"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="43"/>
+<circle x="0" y="0" radius="2.35" width="0.1524" layer="21"/>
+<text x="-1.27" y="-4.445" size="1.27" layer="48">4,5</text>
+<hole x="0" y="0" drill="4.5"/>
+</package>
+<package name="5,0" urn="urn:adsk.eagle:footprint:14245/1" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 5.0 mm with drill center</description>
+<wire x1="4.445" y1="0" x2="2.159" y2="0" width="0.0508" layer="21"/>
+<wire x1="0" y1="4.445" x2="0" y2="2.159" width="0.0508" layer="21"/>
+<wire x1="-2.159" y1="0" x2="-4.445" y2="0" width="0.0508" layer="21"/>
+<wire x1="0" y1="-2.159" x2="0" y2="-4.445" width="0.0508" layer="21"/>
+<wire x1="-2.54" y1="0" x2="0" y2="-2.54" width="3.9116" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="0" width="3.9116" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="4.4958" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="4.699" width="4.5466" layer="39"/>
+<circle x="0" y="0" radius="4.699" width="4.5466" layer="40"/>
+<circle x="0" y="0" radius="4.826" width="2.54" layer="43"/>
+<circle x="0" y="0" radius="4.826" width="2.54" layer="42"/>
+<circle x="0" y="0" radius="4.826" width="2.54" layer="41"/>
+<circle x="0" y="0" radius="2.6" width="0.1524" layer="21"/>
+<text x="-1.27" y="-4.445" size="1.27" layer="48">5,0</text>
+<hole x="0" y="0" drill="5"/>
+</package>
+<package name="3,2" urn="urn:adsk.eagle:footprint:14246/1" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 3.2 mm with drill center</description>
+<wire x1="-2.159" y1="0" x2="0" y2="-2.159" width="2.4892" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.159" x2="2.159" y2="0" width="2.4892" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="3.429" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="39"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="43"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="40"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="41"/>
+<circle x="0" y="0" radius="3.048" width="2.032" layer="42"/>
+<circle x="0" y="0" radius="1.7" width="0.2032" layer="21"/>
+<hole x="0" y="0" drill="3.2"/>
+</package>
+<package name="4,3" urn="urn:adsk.eagle:footprint:14247/1" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 4.3 mm with drill center</description>
+<wire x1="-2.54" y1="0" x2="0" y2="-2.54" width="3.9116" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="0" width="3.9116" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="4.4958" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.1524" layer="51"/>
+<circle x="0" y="0" radius="4.699" width="4.5466" layer="39"/>
+<circle x="0" y="0" radius="4.699" width="4.5466" layer="40"/>
+<circle x="0" y="0" radius="3.8184" width="2.54" layer="41"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="42"/>
+<circle x="0" y="0" radius="3.81" width="2.54" layer="43"/>
+<circle x="0" y="0" radius="2.25" width="0.1524" layer="21"/>
+<hole x="0" y="0" drill="4.3"/>
+</package>
+<package name="5,5" urn="urn:adsk.eagle:footprint:14248/1" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; 5.5 mm with drill center</description>
+<wire x1="4.445" y1="0" x2="2.159" y2="0" width="0.0508" layer="21"/>
+<wire x1="0" y1="4.445" x2="0" y2="2.159" width="0.0508" layer="21"/>
+<wire x1="-2.159" y1="0" x2="-4.445" y2="0" width="0.0508" layer="21"/>
+<wire x1="0" y1="-2.159" x2="0" y2="-4.445" width="0.0508" layer="21"/>
+<wire x1="-2.54" y1="0" x2="0" y2="-2.54" width="3.9116" layer="51" curve="90" cap="flat"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="0" width="3.9116" layer="51" curve="-90" cap="flat"/>
+<circle x="0" y="0" radius="4.4958" width="0.1524" layer="21"/>
+<circle x="0" y="0" radius="0.762" width="0.4572" layer="51"/>
+<circle x="0" y="0" radius="4.699" width="4.5466" layer="39"/>
+<circle x="0" y="0" radius="4.699" width="4.5466" layer="40"/>
+<circle x="0" y="0" radius="4.826" width="2.54" layer="43"/>
+<circle x="0" y="0" radius="4.826" width="2.54" layer="42"/>
+<circle x="0" y="0" radius="4.826" width="2.54" layer="41"/>
+<circle x="0" y="0" radius="2.85" width="0.1524" layer="21"/>
+<hole x="0" y="0" drill="5.5"/>
+</package>
+</packages>
+<packages3d>
+<package3d name="2,8" urn="urn:adsk.eagle:package:14271/1" type="box" library_version="2">
+<description>MOUNTING HOLE 2.8 mm with drill center</description>
+<packageinstances>
+<packageinstance name="2,8"/>
+</packageinstances>
+</package3d>
+<package3d name="3,0" urn="urn:adsk.eagle:package:14277/1" type="box" library_version="2">
+<description>MOUNTING HOLE 3.0 mm with drill center</description>
+<packageinstances>
+<packageinstance name="3,0"/>
+</packageinstances>
+</package3d>
+<package3d name="3,3" urn="urn:adsk.eagle:package:14278/1" type="box" library_version="2">
+<description>MOUNTING HOLE 3.3 mm with drill center</description>
+<packageinstances>
+<packageinstance name="3,3"/>
+</packageinstances>
+</package3d>
+<package3d name="3,6" urn="urn:adsk.eagle:package:14272/1" type="box" library_version="2">
+<description>MOUNTING HOLE 3.6 mm with drill center</description>
+<packageinstances>
+<packageinstance name="3,6"/>
+</packageinstances>
+</package3d>
+<package3d name="4,1" urn="urn:adsk.eagle:package:14273/1" type="box" library_version="2">
+<description>MOUNTING HOLE 4.1 mm with drill center</description>
+<packageinstances>
+<packageinstance name="4,1"/>
+</packageinstances>
+</package3d>
+<package3d name="4,5" urn="urn:adsk.eagle:package:14274/1" type="box" library_version="2">
+<description>MOUNTING HOLE 4.5 mm with drill center</description>
+<packageinstances>
+<packageinstance name="4,5"/>
+</packageinstances>
+</package3d>
+<package3d name="5,0" urn="urn:adsk.eagle:package:14276/1" type="box" library_version="2">
+<description>MOUNTING HOLE 5.0 mm with drill center</description>
+<packageinstances>
+<packageinstance name="5,0"/>
+</packageinstances>
+</package3d>
+<package3d name="3,2" urn="urn:adsk.eagle:package:14275/1" type="box" library_version="2">
+<description>MOUNTING HOLE 3.2 mm with drill center</description>
+<packageinstances>
+<packageinstance name="3,2"/>
+</packageinstances>
+</package3d>
+<package3d name="4,3" urn="urn:adsk.eagle:package:14289/1" type="box" library_version="2">
+<description>MOUNTING HOLE 4.3 mm with drill center</description>
+<packageinstances>
+<packageinstance name="4,3"/>
+</packageinstances>
+</package3d>
+<package3d name="5,5" urn="urn:adsk.eagle:package:14279/1" type="box" library_version="2">
+<description>MOUNTING HOLE 5.5 mm with drill center</description>
+<packageinstances>
+<packageinstance name="5,5"/>
+</packageinstances>
+</package3d>
+</packages3d>
+<symbols>
+<symbol name="MOUNT-HOLE" urn="urn:adsk.eagle:symbol:14238/1" library_version="2">
+<wire x1="0" y1="1.27" x2="1.27" y2="0" width="1.524" layer="94" curve="-90" cap="flat"/>
+<wire x1="-1.27" y1="0" x2="0" y2="-1.27" width="1.524" layer="94" curve="90" cap="flat"/>
+<wire x1="-0.508" y1="0" x2="0.508" y2="0" width="0.0508" layer="94"/>
+<wire x1="0" y1="0.508" x2="0" y2="-0.508" width="0.0508" layer="94"/>
+<circle x="0" y="0" radius="2.032" width="0.0508" layer="94"/>
+<circle x="0" y="0" radius="0.508" width="0.0508" layer="94"/>
+<text x="2.032" y="0.5842" size="1.778" layer="95">&gt;NAME</text>
+<text x="2.032" y="-2.4638" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="MOUNT-HOLE" urn="urn:adsk.eagle:component:14301/2" prefix="H" library_version="2">
+<description>&lt;b&gt;MOUNTING HOLE&lt;/b&gt; with drill center marker</description>
+<gates>
+<gate name="G$1" symbol="MOUNT-HOLE" x="0" y="0"/>
+</gates>
+<devices>
+<device name="2.8" package="2,8">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:14271/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="15" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="3.0" package="3,0">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:14277/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="3" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="3.3" package="3,3">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:14278/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="3" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="3.6" package="3,6">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:14272/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="2" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="4.1" package="4,1">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:14273/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="0" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="4.5" package="4,5">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:14274/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="0" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="5.0" package="5,0">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:14276/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="0" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="3.2" package="3,2">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:14275/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="7" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="4.3" package="4,3">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:14289/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="0" constant="no"/>
+</technology>
+</technologies>
+</device>
+<device name="5.5" package="5,5">
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:14279/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="1" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
+<library name="jumper" urn="urn:adsk.eagle:library:252">
+<description>&lt;b&gt;Jumpers&lt;/b&gt;&lt;p&gt;
+&lt;author&gt;Created by librarian@cadsoft.de&lt;/author&gt;</description>
+<packages>
+<package name="JP1" urn="urn:adsk.eagle:footprint:15398/1" library_version="2">
+<description>&lt;b&gt;JUMPER&lt;/b&gt;</description>
+<wire x1="-1.016" y1="0" x2="-1.27" y2="0.254" width="0.1524" layer="21"/>
+<wire x1="-1.016" y1="0" x2="-1.27" y2="-0.254" width="0.1524" layer="21"/>
+<wire x1="1.016" y1="0" x2="1.27" y2="0.254" width="0.1524" layer="21"/>
+<wire x1="1.016" y1="0" x2="1.27" y2="-0.254" width="0.1524" layer="21"/>
+<wire x1="1.27" y1="-0.254" x2="1.27" y2="-2.286" width="0.1524" layer="21"/>
+<wire x1="1.016" y1="-2.54" x2="1.27" y2="-2.286" width="0.1524" layer="21"/>
+<wire x1="1.27" y1="2.286" x2="1.016" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="1.27" y1="2.286" x2="1.27" y2="0.254" width="0.1524" layer="21"/>
+<wire x1="1.016" y1="2.54" x2="-1.016" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="-1.27" y1="2.286" x2="-1.016" y2="2.54" width="0.1524" layer="21"/>
+<wire x1="-1.27" y1="2.286" x2="-1.27" y2="0.254" width="0.1524" layer="21"/>
+<wire x1="-1.27" y1="-0.254" x2="-1.27" y2="-2.286" width="0.1524" layer="21"/>
+<wire x1="-1.016" y1="-2.54" x2="-1.27" y2="-2.286" width="0.1524" layer="21"/>
+<wire x1="-1.016" y1="-2.54" x2="1.016" y2="-2.54" width="0.1524" layer="21"/>
+<pad name="1" x="0" y="-1.27" drill="0.9144" shape="long"/>
+<pad name="2" x="0" y="1.27" drill="0.9144" shape="long"/>
+<text x="-1.651" y="-2.54" size="1.27" layer="25" ratio="10" rot="R90">&gt;NAME</text>
+<text x="2.921" y="-2.54" size="1.27" layer="27" ratio="10" rot="R90">&gt;VALUE</text>
+<rectangle x1="-0.3048" y1="0.9652" x2="0.3048" y2="1.5748" layer="51"/>
+<rectangle x1="-0.3048" y1="-1.5748" x2="0.3048" y2="-0.9652" layer="51"/>
+</package>
+<package name="JP2" urn="urn:adsk.eagle:footprint:15390/1" library_version="2">
+<description>&lt;b&gt;JUMPER&lt;/b&gt;</description>
+<wire x1="-3.81" y1="-1.016" x2="-3.81" y2="1.016" width="0.1524" layer="21"/>
+<wire x1="3.556" y1="1.27" x2="1.524" y2="1.27" width="0.1524" layer="21"/>
+<wire x1="1.27" y1="1.016" x2="1.524" y2="1.27" width="0.1524" layer="21"/>
+<wire x1="3.556" y1="-1.27" x2="1.524" y2="-1.27" width="0.1524" layer="21"/>
+<wire x1="1.27" y1="-1.016" x2="1.524" y2="-1.27" width="0.1524" layer="21"/>
+<wire x1="3.556" y1="-1.27" x2="3.81" y2="-1.016" width="0.1524" layer="21"/>
+<wire x1="3.556" y1="1.27" x2="3.81" y2="1.016" width="0.1524" layer="21"/>
+<wire x1="3.81" y1="1.016" x2="3.81" y2="-1.016" width="0.1524" layer="21"/>
+<wire x1="1.016" y1="1.27" x2="1.27" y2="1.016" width="0.1524" layer="21"/>
+<wire x1="1.016" y1="1.27" x2="-1.016" y2="1.27" width="0.1524" layer="21"/>
+<wire x1="-1.27" y1="1.016" x2="-1.016" y2="1.27" width="0.1524" layer="21"/>
+<wire x1="-1.524" y1="1.27" x2="-1.27" y2="1.016" width="0.1524" layer="21"/>
+<wire x1="-3.81" y1="1.016" x2="-3.556" y2="1.27" width="0.1524" layer="21"/>
+<wire x1="-1.524" y1="1.27" x2="-3.556" y2="1.27" width="0.1524" layer="21"/>
+<wire x1="1.016" y1="-1.27" x2="1.27" y2="-1.016" width="0.1524" layer="21"/>
+<wire x1="-1.27" y1="-1.016" x2="-1.016" y2="-1.27" width="0.1524" layer="21"/>
+<wire x1="-1.524" y1="-1.27" x2="-1.27" y2="-1.016" width="0.1524" layer="21"/>
+<wire x1="-3.81" y1="-1.016" x2="-3.556" y2="-1.27" width="0.1524" layer="21"/>
+<wire x1="1.016" y1="-1.27" x2="-1.016" y2="-1.27" width="0.1524" layer="21"/>
+<wire x1="-1.524" y1="-1.27" x2="-3.556" y2="-1.27" width="0.1524" layer="21"/>
+<pad name="1" x="-2.54" y="0" drill="0.9144" shape="long" rot="R90"/>
+<pad name="2" x="0" y="0" drill="0.9144" shape="long" rot="R90"/>
+<pad name="3" x="2.54" y="0" drill="0.9144" shape="long" rot="R90"/>
+<text x="-3.556" y="1.651" size="1.27" layer="25" ratio="10">&gt;NAME</text>
+<text x="-2.54" y="-2.667" size="0.9906" layer="21" ratio="12">1</text>
+<text x="0" y="-2.667" size="0.9906" layer="21" ratio="12">2</text>
+<text x="2.54" y="-2.667" size="0.9906" layer="21" ratio="12">3</text>
+<text x="-3.556" y="-4.318" size="1.27" layer="27" ratio="10">&gt;VALUE</text>
+<rectangle x1="-2.8448" y1="-0.3048" x2="-2.2352" y2="0.3048" layer="51"/>
+<rectangle x1="-0.3048" y1="-0.3048" x2="0.3048" y2="0.3048" layer="51"/>
+<rectangle x1="2.2352" y1="-0.3048" x2="2.8448" y2="0.3048" layer="51"/>
+</package>
+</packages>
+<packages3d>
+<package3d name="JP1" urn="urn:adsk.eagle:package:15455/1" type="box" library_version="2">
+<description>JUMPER</description>
+<packageinstances>
+<packageinstance name="JP1"/>
+</packageinstances>
+</package3d>
+<package3d name="JP2" urn="urn:adsk.eagle:package:15452/1" type="box" library_version="2">
+<description>JUMPER</description>
+<packageinstances>
+<packageinstance name="JP2"/>
+</packageinstances>
+</package3d>
+</packages3d>
+<symbols>
+<symbol name="JP2E" urn="urn:adsk.eagle:symbol:15391/1" library_version="2">
+<wire x1="0" y1="0" x2="0" y2="1.27" width="0.1524" layer="94"/>
+<wire x1="0" y1="2.54" x2="0" y2="1.27" width="0.4064" layer="94"/>
+<wire x1="2.54" y1="0" x2="2.54" y2="1.27" width="0.1524" layer="94"/>
+<wire x1="2.54" y1="2.54" x2="2.54" y2="1.27" width="0.4064" layer="94"/>
+<wire x1="-0.635" y1="0" x2="3.175" y2="0" width="0.4064" layer="94"/>
+<wire x1="3.175" y1="0" x2="3.175" y2="0.635" width="0.4064" layer="94"/>
+<wire x1="3.175" y1="0.635" x2="-0.635" y2="0.635" width="0.4064" layer="94"/>
+<wire x1="-0.635" y1="0.635" x2="-0.635" y2="0" width="0.4064" layer="94"/>
+<text x="-1.27" y="0" size="1.778" layer="95" rot="R90">&gt;NAME</text>
+<text x="5.715" y="0" size="1.778" layer="96" rot="R90">&gt;VALUE</text>
+<pin name="1" x="0" y="-2.54" visible="pad" length="short" direction="pas" rot="R90"/>
+<pin name="2" x="2.54" y="-2.54" visible="pad" length="short" direction="pas" rot="R90"/>
+</symbol>
+<symbol name="JP3E" urn="urn:adsk.eagle:symbol:15389/1" library_version="2">
+<wire x1="2.54" y1="0" x2="2.54" y2="1.27" width="0.1524" layer="94"/>
+<wire x1="0" y1="0" x2="0" y2="1.27" width="0.1524" layer="94"/>
+<wire x1="-2.54" y1="0" x2="-2.54" y2="1.27" width="0.1524" layer="94"/>
+<wire x1="2.54" y1="2.54" x2="2.54" y2="1.27" width="0.4064" layer="94"/>
+<wire x1="0" y1="2.54" x2="0" y2="1.27" width="0.4064" layer="94"/>
+<wire x1="-2.54" y1="2.54" x2="-2.54" y2="1.27" width="0.4064" layer="94"/>
+<wire x1="-3.175" y1="0" x2="3.175" y2="0" width="0.4064" layer="94"/>
+<wire x1="3.175" y1="0" x2="3.175" y2="0.635" width="0.4064" layer="94"/>
+<wire x1="3.175" y1="0.635" x2="-3.175" y2="0.635" width="0.4064" layer="94"/>
+<wire x1="-3.175" y1="0.635" x2="-3.175" y2="0" width="0.4064" layer="94"/>
+<text x="-3.81" y="0" size="1.778" layer="95" rot="R90">&gt;NAME</text>
+<text x="5.715" y="0" size="1.778" layer="96" rot="R90">&gt;VALUE</text>
+<pin name="1" x="-2.54" y="-2.54" visible="pad" length="short" direction="pas" rot="R90"/>
+<pin name="2" x="0" y="-2.54" visible="pad" length="short" direction="pas" rot="R90"/>
+<pin name="3" x="2.54" y="-2.54" visible="pad" length="short" direction="pas" rot="R90"/>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="JP1E" urn="urn:adsk.eagle:component:15487/2" prefix="JP" uservalue="yes" library_version="2">
+<description>&lt;b&gt;JUMPER&lt;/b&gt;</description>
+<gates>
+<gate name="A" symbol="JP2E" x="2.54" y="0"/>
+</gates>
+<devices>
+<device name="" package="JP1">
+<connects>
+<connect gate="A" pin="1" pad="1"/>
+<connect gate="A" pin="2" pad="2"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:15455/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="61" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="JP2E" urn="urn:adsk.eagle:component:15482/2" prefix="JP" uservalue="yes" library_version="2">
+<description>&lt;b&gt;JUMPER&lt;/b&gt;</description>
+<gates>
+<gate name="1" symbol="JP3E" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="JP2">
+<connects>
+<connect gate="1" pin="1" pad="1"/>
+<connect gate="1" pin="2" pad="2"/>
+<connect gate="1" pin="3" pad="3"/>
+</connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:15452/1"/>
+</package3dinstances>
+<technologies>
+<technology name="">
+<attribute name="POPULARITY" value="34" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
 </libraries>
 <attributes>
 </attributes>
 <variantdefs>
 </variantdefs>
 <classes>
-<class number="0" name="default" width="0" drill="0">
+<class number="0" name="default" width="0.006453125" drill="0">
+</class>
+<class number="1" name="power" width="1.27" drill="0">
 </class>
 </classes>
 <groups>
@@ -18380,19 +18654,11 @@ Cathode = K, Anode = A</description>
 <part name="P+5" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="+5V" device=""/>
 <part name="X5" library="con-wago255" library_urn="urn:adsk.eagle:library:198" deviceset="233-202" device="" package3d_urn="urn:adsk.eagle:package:10884/1" value="DG240 2,54-2"/>
 <part name="X6" library="con-wago255" library_urn="urn:adsk.eagle:library:198" deviceset="233-202" device="" package3d_urn="urn:adsk.eagle:package:10884/1" value="DG240 2,54-2"/>
-<part name="J1" library="jumper" library_urn="urn:adsk.eagle:library:252" deviceset="JP2E" device="" package3d_urn="urn:adsk.eagle:package:15452/1" value="MPE 087-1-003"/>
 <part name="P+6" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="V+" device=""/>
 <part name="P+7" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="+5V" device=""/>
 <part name="P+8" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCC" device=""/>
 <part name="P+3" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCC" device=""/>
-<part name="RESET" library="jumper" library_urn="urn:adsk.eagle:library:252" deviceset="JP1E" device="" package3d_urn="urn:adsk.eagle:package:15455/1" value="MPE 087-1-002"/>
 <part name="GND3" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
-<part name="X7" library="con-molex" library_urn="urn:adsk.eagle:library:165" deviceset="22-23-2031" device="" package3d_urn="urn:adsk.eagle:package:8078634/1" value="PSS 254/3G"/>
-<part name="X8" library="con-molex" library_urn="urn:adsk.eagle:library:165" deviceset="22-23-2031" device="" package3d_urn="urn:adsk.eagle:package:8078634/1" value="PSS 254/3G"/>
-<part name="X9" library="con-molex" library_urn="urn:adsk.eagle:library:165" deviceset="22-23-2031" device="" package3d_urn="urn:adsk.eagle:package:8078634/1" value="PSS 254/3G"/>
-<part name="X10" library="con-molex" library_urn="urn:adsk.eagle:library:165" deviceset="22-23-2031" device="" package3d_urn="urn:adsk.eagle:package:8078634/1" value="PSS 254/3G"/>
-<part name="X11" library="con-molex" library_urn="urn:adsk.eagle:library:165" deviceset="22-23-2031" device="" package3d_urn="urn:adsk.eagle:package:8078634/1" value="PSS 254/3G"/>
-<part name="X12" library="con-molex" library_urn="urn:adsk.eagle:library:165" deviceset="22-23-2031" device="" package3d_urn="urn:adsk.eagle:package:8078634/1" value="PSS 254/3G"/>
 <part name="GND7" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="P+9" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="+5V" device=""/>
 <part name="R3" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="0207/10" package3d_urn="urn:adsk.eagle:package:23491/2" value="10k"/>
@@ -18407,6 +18673,18 @@ Cathode = K, Anode = A</description>
 <part name="P+10" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="+5V" device=""/>
 <part name="R4" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="0207/10" package3d_urn="urn:adsk.eagle:package:23491/2" value="10k"/>
 <part name="D1" library="_smd" deviceset="B5819W" device=""/>
+<part name="H1" library="holes" library_urn="urn:adsk.eagle:library:237" deviceset="MOUNT-HOLE" device="3.2" package3d_urn="urn:adsk.eagle:package:14275/1"/>
+<part name="H2" library="holes" library_urn="urn:adsk.eagle:library:237" deviceset="MOUNT-HOLE" device="3.2" package3d_urn="urn:adsk.eagle:package:14275/1"/>
+<part name="H3" library="holes" library_urn="urn:adsk.eagle:library:237" deviceset="MOUNT-HOLE" device="3.2" package3d_urn="urn:adsk.eagle:package:14275/1"/>
+<part name="H4" library="holes" library_urn="urn:adsk.eagle:library:237" deviceset="MOUNT-HOLE" device="3.2" package3d_urn="urn:adsk.eagle:package:14275/1"/>
+<part name="JP1" library="jumper" library_urn="urn:adsk.eagle:library:252" deviceset="JP1E" device="" package3d_urn="urn:adsk.eagle:package:15455/1"/>
+<part name="JP2" library="jumper" library_urn="urn:adsk.eagle:library:252" deviceset="JP2E" device="" package3d_urn="urn:adsk.eagle:package:15452/1"/>
+<part name="JP3" library="jumper" library_urn="urn:adsk.eagle:library:252" deviceset="JP2E" device="" package3d_urn="urn:adsk.eagle:package:15452/1"/>
+<part name="JP4" library="jumper" library_urn="urn:adsk.eagle:library:252" deviceset="JP2E" device="" package3d_urn="urn:adsk.eagle:package:15452/1"/>
+<part name="JP5" library="jumper" library_urn="urn:adsk.eagle:library:252" deviceset="JP2E" device="" package3d_urn="urn:adsk.eagle:package:15452/1"/>
+<part name="JP6" library="jumper" library_urn="urn:adsk.eagle:library:252" deviceset="JP2E" device="" package3d_urn="urn:adsk.eagle:package:15452/1"/>
+<part name="JP7" library="jumper" library_urn="urn:adsk.eagle:library:252" deviceset="JP2E" device="" package3d_urn="urn:adsk.eagle:package:15452/1"/>
+<part name="JP8" library="jumper" library_urn="urn:adsk.eagle:library:252" deviceset="JP2E" device="" package3d_urn="urn:adsk.eagle:package:15452/1"/>
 </parts>
 <sheets>
 <sheet>
@@ -18416,7 +18694,7 @@ Cathode = K, Anode = A</description>
 <text x="271.78" y="246.38" size="1.778" layer="97" grouprefs="OUTPUTS-SERVO">nur bestücken wenn Servos verwendet werden</text>
 <text x="289.56" y="30.48" size="1.778" layer="97">- Fixed 6N137 DCC input circuit: corrected 5V supply and enable connection
 - added 3.3V output pull-up</text>
-<text x="378.46" y="7.62" size="2.54" layer="97">A</text>
+<text x="378.46" y="7.62" size="2.54" layer="97">B</text>
 </plain>
 <instances>
 <instance part="FRAME1" gate="G$1" x="0" y="0" smashed="yes"/>
@@ -18518,9 +18796,6 @@ Cathode = K, Anode = A</description>
 <attribute name="NAME" x="30.48" y="246.38" size="1.778" layer="95" rot="MR0"/>
 <attribute name="VALUE" x="24.13" y="246.38" size="1.778" layer="96" rot="MR270"/>
 </instance>
-<instance part="J1" gate="1" x="137.16" y="76.2" smashed="yes" grouprefs="POWER_SELECTOR">
-<attribute name="NAME" x="141.097" y="78.232" size="1.778" layer="95"/>
-</instance>
 <instance part="P+6" gate="1" x="137.16" y="60.96" smashed="yes" rot="R180" grouprefs="POWER_SELECTOR">
 <attribute name="VALUE" x="139.7" y="63.5" size="1.778" layer="96" rot="R270"/>
 </instance>
@@ -18533,66 +18808,8 @@ Cathode = K, Anode = A</description>
 <instance part="P+3" gate="VCC" x="96.52" y="243.84" smashed="yes" grouprefs="POWER">
 <attribute name="VALUE" x="93.98" y="241.3" size="1.778" layer="96" rot="R90"/>
 </instance>
-<instance part="RESET" gate="A" x="147.32" y="111.76" smashed="yes" grouprefs="ESP32_RESET">
-<attribute name="NAME" x="146.05" y="111.76" size="1.778" layer="95" rot="R90"/>
-<attribute name="VALUE" x="153.035" y="111.76" size="1.778" layer="96" rot="R90"/>
-</instance>
 <instance part="GND3" gate="1" x="149.86" y="99.06" smashed="yes" grouprefs="ESP32_RESET">
 <attribute name="VALUE" x="147.32" y="96.52" size="1.778" layer="96"/>
-</instance>
-<instance part="X7" gate="-1" x="309.88" y="228.6" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="227.838" size="1.524" layer="95"/>
-</instance>
-<instance part="X7" gate="-2" x="309.88" y="226.06" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="225.298" size="1.524" layer="95"/>
-</instance>
-<instance part="X7" gate="-3" x="309.88" y="223.52" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="222.758" size="1.524" layer="95"/>
-</instance>
-<instance part="X8" gate="-1" x="309.88" y="213.36" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="212.598" size="1.524" layer="95"/>
-</instance>
-<instance part="X8" gate="-2" x="309.88" y="210.82" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="210.058" size="1.524" layer="95"/>
-</instance>
-<instance part="X8" gate="-3" x="309.88" y="208.28" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="207.518" size="1.524" layer="95"/>
-</instance>
-<instance part="X9" gate="-1" x="309.88" y="198.12" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="197.358" size="1.524" layer="95"/>
-</instance>
-<instance part="X9" gate="-2" x="309.88" y="195.58" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="194.818" size="1.524" layer="95"/>
-</instance>
-<instance part="X9" gate="-3" x="309.88" y="193.04" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="192.278" size="1.524" layer="95"/>
-</instance>
-<instance part="X10" gate="-1" x="309.88" y="185.42" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="184.658" size="1.524" layer="95"/>
-</instance>
-<instance part="X10" gate="-2" x="309.88" y="182.88" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="182.118" size="1.524" layer="95"/>
-</instance>
-<instance part="X10" gate="-3" x="309.88" y="180.34" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="179.578" size="1.524" layer="95"/>
-</instance>
-<instance part="X11" gate="-1" x="309.88" y="172.72" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="171.958" size="1.524" layer="95"/>
-</instance>
-<instance part="X11" gate="-2" x="309.88" y="170.18" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="169.418" size="1.524" layer="95"/>
-</instance>
-<instance part="X11" gate="-3" x="309.88" y="167.64" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="166.878" size="1.524" layer="95"/>
-</instance>
-<instance part="X12" gate="-1" x="309.88" y="160.02" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="159.258" size="1.524" layer="95"/>
-</instance>
-<instance part="X12" gate="-2" x="309.88" y="157.48" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="156.718" size="1.524" layer="95"/>
-</instance>
-<instance part="X12" gate="-3" x="309.88" y="154.94" smashed="yes" grouprefs="OUTPUTS-SERVO">
-<attribute name="NAME" x="312.42" y="154.178" size="1.524" layer="95"/>
 </instance>
 <instance part="GND7" gate="1" x="292.1" y="121.92" smashed="yes" grouprefs="OUTPUTS-SERVO">
 <attribute name="VALUE" x="289.56" y="119.38" size="1.778" layer="96"/>
@@ -18644,11 +18861,59 @@ Cathode = K, Anode = A</description>
 <attribute name="NAME" x="70.8914" y="159.9184" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="71.1454" y="167.0558" size="1.778" layer="96" rot="R180"/>
 </instance>
+<instance part="H1" gate="G$1" x="294.64" y="48.26" smashed="yes" rot="R90">
+<attribute name="NAME" x="294.0558" y="50.292" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="297.1038" y="50.292" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="H2" gate="G$1" x="302.26" y="48.26" smashed="yes" rot="R90">
+<attribute name="NAME" x="301.6758" y="50.292" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="304.7238" y="50.292" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="H3" gate="G$1" x="309.88" y="48.26" smashed="yes" rot="R90">
+<attribute name="NAME" x="309.2958" y="50.292" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="312.3438" y="50.292" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="H4" gate="G$1" x="317.5" y="48.26" smashed="yes" rot="R90">
+<attribute name="NAME" x="316.9158" y="50.292" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="319.9638" y="50.292" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="JP1" gate="A" x="147.32" y="111.76" smashed="yes" grouprefs="ESP32_RESET">
+<attribute name="NAME" x="146.05" y="111.76" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="153.035" y="111.76" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="JP2" gate="1" x="137.16" y="76.2" smashed="yes" grouprefs="POWER_SELECTOR">
+<attribute name="NAME" x="133.35" y="76.2" size="1.778" layer="95" rot="R90"/>
+<attribute name="VALUE" x="142.875" y="76.2" size="1.778" layer="96" rot="R90"/>
+</instance>
+<instance part="JP3" gate="1" x="309.88" y="226.06" smashed="yes" rot="R270" grouprefs="OUTPUTS-SERVO">
+<attribute name="NAME" x="309.88" y="229.87" size="1.778" layer="95"/>
+<attribute name="VALUE" x="309.88" y="220.345" size="1.778" layer="96"/>
+</instance>
+<instance part="JP4" gate="1" x="309.88" y="210.82" smashed="yes" rot="R270" grouprefs="OUTPUTS-SERVO">
+<attribute name="NAME" x="309.88" y="214.63" size="1.778" layer="95"/>
+<attribute name="VALUE" x="309.88" y="205.105" size="1.778" layer="96"/>
+</instance>
+<instance part="JP5" gate="1" x="309.88" y="195.58" smashed="yes" rot="R270" grouprefs="OUTPUTS-SERVO">
+<attribute name="NAME" x="309.88" y="199.39" size="1.778" layer="95"/>
+<attribute name="VALUE" x="309.88" y="189.865" size="1.778" layer="96"/>
+</instance>
+<instance part="JP6" gate="1" x="309.88" y="182.88" smashed="yes" rot="R270" grouprefs="OUTPUTS-SERVO">
+<attribute name="NAME" x="309.88" y="186.69" size="1.778" layer="95"/>
+<attribute name="VALUE" x="309.88" y="177.165" size="1.778" layer="96"/>
+</instance>
+<instance part="JP7" gate="1" x="309.88" y="170.18" smashed="yes" rot="R270" grouprefs="OUTPUTS-SERVO">
+<attribute name="NAME" x="309.88" y="173.99" size="1.778" layer="95"/>
+<attribute name="VALUE" x="309.88" y="164.465" size="1.778" layer="96"/>
+</instance>
+<instance part="JP8" gate="1" x="309.88" y="157.48" smashed="yes" rot="R270" grouprefs="OUTPUTS-SERVO">
+<attribute name="NAME" x="309.88" y="161.29" size="1.778" layer="95"/>
+<attribute name="VALUE" x="309.88" y="151.765" size="1.778" layer="96"/>
+</instance>
 </instances>
 <busses>
 </busses>
 <nets>
-<net name="GND" class="0">
+<net name="GND" class="1">
 <segment>
 <pinref part="IC1" gate="1" pin="GND"/>
 <wire x1="114.3" y1="228.6" x2="114.3" y2="203.2" width="0.1524" layer="91" grouprefs="POWER"/>
@@ -18691,12 +18956,11 @@ Cathode = K, Anode = A</description>
 <pinref part="GND6" gate="1" pin="GND"/>
 </segment>
 <segment>
-<pinref part="RESET" gate="A" pin="2"/>
 <pinref part="GND3" gate="1" pin="GND"/>
 <wire x1="149.86" y1="109.22" x2="149.86" y2="101.6" width="0.1524" layer="91" grouprefs="ESP32_RESET"/>
+<pinref part="JP1" gate="A" pin="2"/>
 </segment>
 <segment>
-<pinref part="X7" gate="-3" pin="S"/>
 <wire x1="307.34" y1="223.52" x2="292.1" y2="223.52" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="292.1" y1="223.52" x2="292.1" y2="208.28" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="292.1" y1="208.28" x2="292.1" y2="193.04" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
@@ -18704,20 +18968,15 @@ Cathode = K, Anode = A</description>
 <wire x1="292.1" y1="180.34" x2="292.1" y2="167.64" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="292.1" y1="167.64" x2="292.1" y2="154.94" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="292.1" y1="154.94" x2="292.1" y2="142.24" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
-<pinref part="X8" gate="-3" pin="S"/>
 <wire x1="292.1" y1="142.24" x2="292.1" y2="124.46" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="307.34" y1="208.28" x2="292.1" y2="208.28" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <junction x="292.1" y="208.28" grouprefs="OUTPUTS-SERVO"/>
-<pinref part="X9" gate="-3" pin="S"/>
 <wire x1="307.34" y1="193.04" x2="292.1" y2="193.04" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <junction x="292.1" y="193.04" grouprefs="OUTPUTS-SERVO"/>
-<pinref part="X10" gate="-3" pin="S"/>
 <wire x1="307.34" y1="180.34" x2="292.1" y2="180.34" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <junction x="292.1" y="180.34" grouprefs="OUTPUTS-SERVO"/>
-<pinref part="X11" gate="-3" pin="S"/>
 <wire x1="307.34" y1="167.64" x2="292.1" y2="167.64" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <junction x="292.1" y="167.64" grouprefs="OUTPUTS-SERVO"/>
-<pinref part="X12" gate="-3" pin="S"/>
 <wire x1="307.34" y1="154.94" x2="292.1" y2="154.94" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <junction x="292.1" y="154.94" grouprefs="OUTPUTS-SERVO"/>
 <pinref part="GND7" gate="1" pin="GND"/>
@@ -18727,6 +18986,12 @@ Cathode = K, Anode = A</description>
 <junction x="292.1" y="223.52" grouprefs="OUTPUTS-SERVO"/>
 <pinref part="C5" gate="G$1" pin="2"/>
 <wire x1="292.1" y1="233.68" x2="289.56" y2="233.68" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
+<pinref part="JP3" gate="1" pin="3"/>
+<pinref part="JP4" gate="1" pin="3"/>
+<pinref part="JP5" gate="1" pin="3"/>
+<pinref part="JP6" gate="1" pin="3"/>
+<pinref part="JP7" gate="1" pin="3"/>
+<pinref part="JP8" gate="1" pin="3"/>
 </segment>
 <segment>
 <pinref part="ESP1" gate="G$1" pin="GND@2"/>
@@ -18753,7 +19018,7 @@ Cathode = K, Anode = A</description>
 <wire x1="91.44" y1="223.52" x2="91.44" y2="218.44" width="0.1524" layer="91" grouprefs="POWER"/>
 </segment>
 </net>
-<net name="+3V3" class="0">
+<net name="+3V3" class="1">
 <segment>
 <pinref part="+3V2" gate="G$1" pin="+3V3"/>
 <pinref part="ESP1" gate="G$1" pin="3V3"/>
@@ -18771,7 +19036,7 @@ Cathode = K, Anode = A</description>
 <wire x1="129.54" y1="177.8" x2="129.54" y2="182.88" width="0.1524" layer="91" grouprefs="DCC-INPUT"/>
 </segment>
 </net>
-<net name="N$5" class="0">
+<net name="FUSE" class="1">
 <segment>
 <pinref part="B1" gate="1" pin="AC1"/>
 <wire x1="63.5" y1="241.3" x2="63.5" y2="243.84" width="0.1524" layer="91" grouprefs="POWER"/>
@@ -18779,7 +19044,7 @@ Cathode = K, Anode = A</description>
 <wire x1="50.8" y1="243.84" x2="63.5" y2="243.84" width="0.1524" layer="91" grouprefs="POWER"/>
 </segment>
 </net>
-<net name="N$6" class="0">
+<net name="AC2" class="1">
 <segment>
 <pinref part="B1" gate="1" pin="AC2"/>
 <wire x1="63.5" y1="231.14" x2="63.5" y2="228.6" width="0.1524" layer="91" grouprefs="POWER"/>
@@ -18836,7 +19101,7 @@ Cathode = K, Anode = A</description>
 <label x="86.36" y="96.52" size="1.778" layer="95" grouprefs="ESP32"/>
 </segment>
 </net>
-<net name="V+" class="0">
+<net name="V+" class="1">
 <segment>
 <pinref part="IC2" gate="G$1" pin="DIODE"/>
 <wire x1="213.36" y1="198.12" x2="243.84" y2="198.12" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -18902,9 +19167,9 @@ Cathode = K, Anode = A</description>
 <wire x1="248.92" y1="167.64" x2="248.92" y2="172.72" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 <segment>
-<pinref part="J1" gate="1" pin="2"/>
 <wire x1="137.16" y1="73.66" x2="137.16" y2="63.5" width="0.1524" layer="91" grouprefs="POWER_SELECTOR"/>
 <pinref part="P+6" gate="1" pin="V+"/>
+<pinref part="JP2" gate="1" pin="2"/>
 </segment>
 </net>
 <net name="O11" class="0">
@@ -18914,9 +19179,9 @@ Cathode = K, Anode = A</description>
 <label x="175.26" y="200.66" size="1.778" layer="95" grouprefs="OUTPUTS"/>
 </segment>
 <segment>
-<pinref part="X7" gate="-1" pin="S"/>
 <wire x1="307.34" y1="228.6" x2="297.18" y2="228.6" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <label x="297.18" y="228.6" size="1.778" layer="95" grouprefs="OUTPUTS-SERVO"/>
+<pinref part="JP3" gate="1" pin="1"/>
 </segment>
 <segment>
 <pinref part="ESP1" gate="G$1" pin="IO23"/>
@@ -18931,9 +19196,9 @@ Cathode = K, Anode = A</description>
 <label x="175.26" y="203.2" size="1.778" layer="95" grouprefs="OUTPUTS"/>
 </segment>
 <segment>
-<pinref part="X8" gate="-1" pin="S"/>
 <wire x1="307.34" y1="213.36" x2="297.18" y2="213.36" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <label x="297.18" y="213.36" size="1.778" layer="95" grouprefs="OUTPUTS-SERVO"/>
+<pinref part="JP4" gate="1" pin="1"/>
 </segment>
 <segment>
 <pinref part="ESP1" gate="G$1" pin="IO22"/>
@@ -18948,9 +19213,9 @@ Cathode = K, Anode = A</description>
 <label x="175.26" y="205.74" size="1.778" layer="95" grouprefs="OUTPUTS"/>
 </segment>
 <segment>
-<pinref part="X9" gate="-1" pin="S"/>
 <wire x1="307.34" y1="198.12" x2="297.18" y2="198.12" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <label x="297.18" y="198.12" size="1.778" layer="95" grouprefs="OUTPUTS-SERVO"/>
+<pinref part="JP5" gate="1" pin="1"/>
 </segment>
 <segment>
 <pinref part="ESP1" gate="G$1" pin="IO21"/>
@@ -18965,9 +19230,9 @@ Cathode = K, Anode = A</description>
 <label x="175.26" y="208.28" size="1.778" layer="95" grouprefs="OUTPUTS"/>
 </segment>
 <segment>
-<pinref part="X10" gate="-1" pin="S"/>
 <wire x1="307.34" y1="185.42" x2="297.18" y2="185.42" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <label x="297.18" y="185.42" size="1.778" layer="95" grouprefs="OUTPUTS-SERVO"/>
+<pinref part="JP6" gate="1" pin="1"/>
 </segment>
 <segment>
 <pinref part="ESP1" gate="G$1" pin="IO19"/>
@@ -18982,9 +19247,9 @@ Cathode = K, Anode = A</description>
 <label x="175.26" y="210.82" size="1.778" layer="95" grouprefs="OUTPUTS"/>
 </segment>
 <segment>
-<pinref part="X11" gate="-1" pin="S"/>
 <wire x1="307.34" y1="172.72" x2="297.18" y2="172.72" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <label x="297.18" y="172.72" size="1.778" layer="95" grouprefs="OUTPUTS-SERVO"/>
+<pinref part="JP7" gate="1" pin="1"/>
 </segment>
 <segment>
 <pinref part="ESP1" gate="G$1" pin="IO18"/>
@@ -18999,9 +19264,9 @@ Cathode = K, Anode = A</description>
 <label x="175.26" y="213.36" size="1.778" layer="95" grouprefs="OUTPUTS"/>
 </segment>
 <segment>
-<pinref part="X12" gate="-1" pin="S"/>
 <wire x1="307.34" y1="160.02" x2="297.18" y2="160.02" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <label x="297.18" y="160.02" size="1.778" layer="95" grouprefs="OUTPUTS-SERVO"/>
+<pinref part="JP8" gate="1" pin="1"/>
 </segment>
 <segment>
 <pinref part="ESP1" gate="G$1" pin="IO17"/>
@@ -19129,7 +19394,7 @@ Cathode = K, Anode = A</description>
 <label x="86.36" y="99.06" size="1.778" layer="95" grouprefs="ESP32"/>
 </segment>
 </net>
-<net name="+5V" class="0">
+<net name="+5V" class="1">
 <segment>
 <pinref part="IC1" gate="1" pin="OUT"/>
 <wire x1="121.92" y1="236.22" x2="134.62" y2="236.22" width="0.1524" layer="91" grouprefs="POWER"/>
@@ -19149,31 +19414,25 @@ Cathode = K, Anode = A</description>
 <junction x="22.86" y="88.9" grouprefs="ESP32"/>
 </segment>
 <segment>
-<pinref part="J1" gate="1" pin="3"/>
 <wire x1="139.7" y1="73.66" x2="139.7" y2="71.12" width="0.1524" layer="91" grouprefs="POWER_SELECTOR"/>
 <wire x1="139.7" y1="71.12" x2="149.86" y2="71.12" width="0.1524" layer="91" grouprefs="POWER_SELECTOR"/>
 <pinref part="P+7" gate="1" pin="+5V"/>
+<pinref part="JP2" gate="1" pin="3"/>
 </segment>
 <segment>
-<pinref part="X7" gate="-2" pin="S"/>
 <wire x1="307.34" y1="226.06" x2="281.94" y2="226.06" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
-<pinref part="X12" gate="-2" pin="S"/>
 <wire x1="281.94" y1="226.06" x2="281.94" y2="210.82" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="281.94" y1="210.82" x2="281.94" y2="195.58" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="281.94" y1="195.58" x2="281.94" y2="182.88" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="281.94" y1="182.88" x2="281.94" y2="170.18" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="281.94" y1="170.18" x2="281.94" y2="157.48" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="281.94" y1="157.48" x2="307.34" y2="157.48" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
-<pinref part="X11" gate="-2" pin="S"/>
 <wire x1="307.34" y1="170.18" x2="281.94" y2="170.18" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <junction x="281.94" y="170.18" grouprefs="OUTPUTS-SERVO"/>
-<pinref part="X10" gate="-2" pin="S"/>
 <wire x1="307.34" y1="182.88" x2="281.94" y2="182.88" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <junction x="281.94" y="182.88" grouprefs="OUTPUTS-SERVO"/>
-<pinref part="X9" gate="-2" pin="S"/>
 <wire x1="307.34" y1="195.58" x2="281.94" y2="195.58" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <junction x="281.94" y="195.58" grouprefs="OUTPUTS-SERVO"/>
-<pinref part="X8" gate="-2" pin="S"/>
 <wire x1="307.34" y1="210.82" x2="281.94" y2="210.82" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
 <junction x="281.94" y="210.82" grouprefs="OUTPUTS-SERVO"/>
 <wire x1="281.94" y1="226.06" x2="281.94" y2="233.68" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
@@ -19186,6 +19445,12 @@ Cathode = K, Anode = A</description>
 <junction x="281.94" y="157.48" grouprefs="OUTPUTS-SERVO"/>
 <pinref part="C4" gate="G$1" pin="1"/>
 <wire x1="281.94" y1="142.24" x2="284.48" y2="142.24" width="0.1524" layer="91" grouprefs="OUTPUTS-SERVO"/>
+<pinref part="JP3" gate="1" pin="2"/>
+<pinref part="JP4" gate="1" pin="2"/>
+<pinref part="JP5" gate="1" pin="2"/>
+<pinref part="JP6" gate="1" pin="2"/>
+<pinref part="JP7" gate="1" pin="2"/>
+<pinref part="JP8" gate="1" pin="2"/>
 </segment>
 <segment>
 <pinref part="OK1" gate="A" pin="VCC"/>
@@ -19198,7 +19463,7 @@ Cathode = K, Anode = A</description>
 <junction x="116.84" y="167.64" grouprefs="DCC-INPUT"/>
 </segment>
 </net>
-<net name="N$1" class="0">
+<net name="OUT8" class="1">
 <segment>
 <pinref part="IC2" gate="G$1" pin="OUT8"/>
 <wire x1="213.36" y1="200.66" x2="223.52" y2="200.66" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19206,7 +19471,7 @@ Cathode = K, Anode = A</description>
 <wire x1="223.52" y1="200.66" x2="223.52" y2="223.52" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$2" class="0">
+<net name="OUT7" class="1">
 <segment>
 <pinref part="IC2" gate="G$1" pin="OUT7"/>
 <wire x1="213.36" y1="203.2" x2="226.06" y2="203.2" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19214,7 +19479,7 @@ Cathode = K, Anode = A</description>
 <wire x1="226.06" y1="203.2" x2="226.06" y2="223.52" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$4" class="0">
+<net name="OUT6" class="1">
 <segment>
 <pinref part="IC2" gate="G$1" pin="OUT6"/>
 <wire x1="213.36" y1="205.74" x2="228.6" y2="205.74" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19222,7 +19487,7 @@ Cathode = K, Anode = A</description>
 <wire x1="228.6" y1="205.74" x2="228.6" y2="223.52" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$7" class="0">
+<net name="OUT5" class="1">
 <segment>
 <pinref part="IC2" gate="G$1" pin="OUT5"/>
 <wire x1="213.36" y1="208.28" x2="231.14" y2="208.28" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19230,7 +19495,7 @@ Cathode = K, Anode = A</description>
 <wire x1="231.14" y1="208.28" x2="231.14" y2="223.52" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$8" class="0">
+<net name="OUT4" class="1">
 <segment>
 <pinref part="IC2" gate="G$1" pin="OUT4"/>
 <wire x1="213.36" y1="210.82" x2="233.68" y2="210.82" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19238,7 +19503,7 @@ Cathode = K, Anode = A</description>
 <wire x1="233.68" y1="210.82" x2="233.68" y2="223.52" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$12" class="0">
+<net name="OUT3" class="1">
 <segment>
 <pinref part="IC2" gate="G$1" pin="OUT3"/>
 <wire x1="213.36" y1="213.36" x2="236.22" y2="213.36" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19246,7 +19511,7 @@ Cathode = K, Anode = A</description>
 <wire x1="236.22" y1="213.36" x2="236.22" y2="223.52" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$13" class="0">
+<net name="OUT2" class="1">
 <segment>
 <pinref part="IC2" gate="G$1" pin="OUT2"/>
 <wire x1="213.36" y1="215.9" x2="238.76" y2="215.9" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19254,7 +19519,7 @@ Cathode = K, Anode = A</description>
 <wire x1="238.76" y1="215.9" x2="238.76" y2="223.52" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$14" class="0">
+<net name="OUT1" class="1">
 <segment>
 <pinref part="IC2" gate="G$1" pin="OUT1"/>
 <wire x1="213.36" y1="218.44" x2="241.3" y2="218.44" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19262,7 +19527,7 @@ Cathode = K, Anode = A</description>
 <wire x1="241.3" y1="218.44" x2="241.3" y2="223.52" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$16" class="0">
+<net name="OUT21" class="1">
 <segment>
 <pinref part="IC3" gate="G$1" pin="OUT1"/>
 <wire x1="213.36" y1="147.32" x2="241.3" y2="147.32" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19270,7 +19535,7 @@ Cathode = K, Anode = A</description>
 <wire x1="241.3" y1="147.32" x2="241.3" y2="152.4" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$17" class="0">
+<net name="OUT22" class="1">
 <segment>
 <pinref part="IC3" gate="G$1" pin="OUT2"/>
 <wire x1="213.36" y1="144.78" x2="238.76" y2="144.78" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19278,7 +19543,7 @@ Cathode = K, Anode = A</description>
 <wire x1="238.76" y1="144.78" x2="238.76" y2="152.4" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$18" class="0">
+<net name="OUT23" class="1">
 <segment>
 <pinref part="IC3" gate="G$1" pin="OUT3"/>
 <wire x1="213.36" y1="142.24" x2="236.22" y2="142.24" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19286,7 +19551,7 @@ Cathode = K, Anode = A</description>
 <wire x1="236.22" y1="142.24" x2="236.22" y2="152.4" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$19" class="0">
+<net name="OUT24" class="1">
 <segment>
 <pinref part="IC3" gate="G$1" pin="OUT4"/>
 <wire x1="213.36" y1="139.7" x2="233.68" y2="139.7" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19294,7 +19559,7 @@ Cathode = K, Anode = A</description>
 <wire x1="233.68" y1="139.7" x2="233.68" y2="152.4" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$20" class="0">
+<net name="OUT25" class="1">
 <segment>
 <pinref part="IC3" gate="G$1" pin="OUT5"/>
 <wire x1="213.36" y1="137.16" x2="231.14" y2="137.16" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19302,7 +19567,7 @@ Cathode = K, Anode = A</description>
 <wire x1="231.14" y1="137.16" x2="231.14" y2="152.4" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$21" class="0">
+<net name="OUT26" class="1">
 <segment>
 <pinref part="IC3" gate="G$1" pin="OUT6"/>
 <wire x1="213.36" y1="134.62" x2="228.6" y2="134.62" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19310,7 +19575,7 @@ Cathode = K, Anode = A</description>
 <wire x1="228.6" y1="134.62" x2="228.6" y2="152.4" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$22" class="0">
+<net name="OUT27" class="1">
 <segment>
 <pinref part="IC3" gate="G$1" pin="OUT7"/>
 <wire x1="213.36" y1="132.08" x2="226.06" y2="132.08" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19318,7 +19583,7 @@ Cathode = K, Anode = A</description>
 <wire x1="226.06" y1="132.08" x2="226.06" y2="152.4" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="N$23" class="0">
+<net name="OUT28" class="1">
 <segment>
 <pinref part="IC3" gate="G$1" pin="OUT8"/>
 <wire x1="213.36" y1="129.54" x2="223.52" y2="129.54" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
@@ -19326,12 +19591,12 @@ Cathode = K, Anode = A</description>
 <wire x1="223.52" y1="129.54" x2="223.52" y2="152.4" width="0.1524" layer="91" grouprefs="OUTPUTS"/>
 </segment>
 </net>
-<net name="VCC" class="0">
+<net name="VCC" class="1">
 <segment>
-<pinref part="J1" gate="1" pin="1"/>
 <wire x1="134.62" y1="73.66" x2="134.62" y2="71.12" width="0.1524" layer="91" grouprefs="POWER_SELECTOR"/>
 <wire x1="134.62" y1="71.12" x2="124.46" y2="71.12" width="0.1524" layer="91" grouprefs="POWER_SELECTOR"/>
 <pinref part="P+8" gate="VCC" pin="VCC"/>
+<pinref part="JP2" gate="1" pin="1"/>
 </segment>
 <segment>
 <pinref part="B1" gate="1" pin="+"/>
@@ -19353,7 +19618,6 @@ Cathode = K, Anode = A</description>
 </net>
 <net name="GPIO39" class="0">
 <segment>
-<pinref part="RESET" gate="A" pin="1"/>
 <wire x1="147.32" y1="109.22" x2="147.32" y2="104.14" width="0.1524" layer="91" grouprefs="ESP32_RESET"/>
 <wire x1="147.32" y1="104.14" x2="134.62" y2="104.14" width="0.1524" layer="91" grouprefs="ESP32_RESET"/>
 <label x="119.38" y="104.14" size="1.778" layer="95" grouprefs="ESP32_RESET"/>
@@ -19361,6 +19625,7 @@ Cathode = K, Anode = A</description>
 <wire x1="134.62" y1="104.14" x2="119.38" y2="104.14" width="0.1524" layer="91" grouprefs="ESP32_RESET"/>
 <wire x1="134.62" y1="104.14" x2="134.62" y2="109.22" width="0.1524" layer="91" grouprefs="ESP32_RESET"/>
 <junction x="134.62" y="104.14" grouprefs="ESP32_RESET"/>
+<pinref part="JP1" gate="A" pin="1"/>
 </segment>
 <segment>
 <pinref part="ESP1" gate="G$1" pin="VN-IO39"/>
@@ -19368,7 +19633,7 @@ Cathode = K, Anode = A</description>
 <label x="30.48" y="119.38" size="1.778" layer="95" grouprefs="ESP32"/>
 </segment>
 </net>
-<net name="N$15" class="0">
+<net name="AC1" class="1">
 <segment>
 <pinref part="X6" gate="G$1" pin="-1"/>
 <pinref part="F1" gate="1" pin="1"/>

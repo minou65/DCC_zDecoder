@@ -168,6 +168,8 @@ Der zDecoder untersützt folgende Betriebsarten
 
 ## Schema
 
+Das vollständige [Schema als PDF](sch/DCC%20zDecoder.pdf) und das [PCB-Layout als PNG](sch/DCC%20zDecoder.png) sind im Verzeichnis `sch` verfügbar.
+
 ![PCB Board](img/pcb-board.png)
 
 ![Schema](img/schema.png)
